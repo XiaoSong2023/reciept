@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Claude Token Receipt Maker",
+  "description": "Generate stylish shopping receipts for Claude API token usage and export them as PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

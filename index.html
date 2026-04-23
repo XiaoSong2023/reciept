@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+    <script>
+      // Prevent "Cannot redefine property: ethereum" error from browser extensions
+      (function() {
+        try {
+          const descriptor = Object.getOwnPropertyDescriptor(window, 'ethereum');
+          if (descriptor && !descriptor.configurable) {
+            console.warn('window.ethereum is already defined as non-configurable.');
+          } else if (!descriptor) {
+            Object.defineProperty(window, 'ethereum', {
+              value: undefined,
+              writable: true,
+              configurable: true
+            });
+          }
+        } catch (e) {
+          // Ignore errors
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

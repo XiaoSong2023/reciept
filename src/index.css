@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Noto Serif SC", serif; /* Elegant like FangSong */
+  
+  /* Use HEX values to avoid oklch issues with html2canvas */
+  --color-brand: #f59e0b; /* amber-500 */
+  --color-brand-hover: #fbbf24; /* amber-400 */
+  --color-bg-dark: #0f0f10;
+  --color-panel-dark: #161618;
+  --color-border-dark: #2a2a2c;
+  --color-receipt-white: #f8f8f2;
+  
+  /* Explicitly define grayscale to avoid oklch */
+  --color-zinc-100: #f4f4f5;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-300: #d4d4d8;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #52525b;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-800: #27272a;
+  --color-zinc-900: #18181b;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-[#e0e0e0] font-sans h-screen overflow-hidden;
+  }
+}
+
+@layer components {
+  .jagged-edge {
+    background-image: linear-gradient(135deg, transparent 50%, #f8f8f2 50%), 
+                      linear-gradient(-135deg, transparent 50%, #f8f8f2 50%);
+    background-size: 10px 10px;
+  }
+}
